@@ -1,0 +1,30 @@
+body{
+    background-image: url(./img/showcase.jpg);
+}
+h1{
+    background-color: yellow;
+    font-family: 'Roboto Mono';font-size: 25px;
+    text-align: center;
+    color: blue;
+    border: 1px;
+    border-color: black;
+    border-style: solid;
+    margin-right: 100px;
+    margin-left: 100px;
+}
+.artikel{
+    background-color: lightgray;
+    margin-left: 120px;
+    margin-right: 120px;
+    border: 2px;
+    border-style: solid;
+    margin-top: 20px;
+}
+
+.artikel_text{
+    text-align: center;
+}
+
+.debut{
+    margin-left: 30%;
+}
